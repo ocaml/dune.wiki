@@ -21,7 +21,7 @@ Attendees: @Alizter, @punchagan, @Leonidas-from-XIV, @Sudha247, @tim-ats-d
 - Is there a way to check whether a workspace is locked?
   * Editors should not need to care, as the Dune lock is an internal Dune thing
   * Dune should deal talking to running Dune instances via RPC instead of failing
-  * `dune pkg lock` currently fails when there is another instance
+  * `dune pkg enabled` currently fails when there is another instance
   * There are some workarounds for this
   * VS Code should be launching a watch server
   * Open issues about commands that fail to communicate via RPC
