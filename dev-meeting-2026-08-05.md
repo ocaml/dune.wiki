@@ -5,4 +5,4 @@
 
 # Meeting
 
-Attendees: @Alizter, @punchagan, @Leonidas-from-XIV, @Sudha247, @tim-ats-d
+Attendees: @Alizter, @Sudha257, ...
