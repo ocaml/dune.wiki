@@ -12,7 +12,7 @@
         * Would be nice to include if we can get fixed, but isn't really a blocker
   * Shon aiming to wrap up release automation: wrap the bash scripts into github actions
 * Dune tools (@shonfeder, @Sudha247)
-  * PR out of draft and we will merge tomorrow, unless we get any more feedback https://github.com/ocaml/dune/pull/13457
+  * PR for requirements articulation out of draft and we will merge tomorrow, unless we get any more feedback https://github.com/ocaml/dune/pull/13457
 
 # Meeting
 
