@@ -2,7 +2,7 @@
 
 # Meeting
 
-Attendees: Nat Karmlos, Ali Caglayan, Rudi Grinberg, Shon Feder, Marek Kubica, Ambre Suhamy, Puneeth Chaganti
+Attendees: Nat Karmlos, Ali Caglayan, Rudi Grinberg, Shon Feder, Marek Kubica, Ambre Suhamy, Puneeth Chaganti, Arthur Wendling
 
 # Notes
 
