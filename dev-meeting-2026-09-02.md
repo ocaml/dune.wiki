@@ -23,7 +23,8 @@ Attendees: Nat Karmlos, Ali Caglayan, Rudi Grinberg, Shon Feder, Marek Kubica, A
     - Seems like yes.
   - Ali: could this be useful for giving insight into https://github.com/ocaml/dune/pull/14492
   - Nat: Will be doing a write up and public demo when internship ends
-- On the package dependencies
+- On the package dependency issue blocking the release 
   - https://github.com/ocaml/dune/issues/15511
-- Tools stanza semantics
-  - 
+  - Ali has patch that takes library closure, but requires a month of duplicated code and "monkey patching"
+  - Now inclined to revert the depends change, to unblock release, than reintroduce with transitive closure semantics
+    - This will set us back on https://github.com/ocaml/dune/issues/8652
