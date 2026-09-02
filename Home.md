@@ -1,4 +1,9 @@
-Dev meetings
+Zulip Chat 💬
+-------------
+
+Dune devs and users use the [#dune](https://ocaml.zulipchat.com/#narrow/channel/527834-dune) channel on https://ocaml.zulipchat.com for semi-synchronous chatting. You're welcome to join us there!
+
+Dev meetings 🐫🐫🐫 
 ------------
 
 ### Schedule :calendar: 
