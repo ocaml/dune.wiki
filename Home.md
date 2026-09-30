@@ -16,6 +16,7 @@ Each calendar event has a video link associated.
 
 ### Minutes :spiral_notepad:
 
+- [2026-09-30](dev-meeting-2026-09-30)
 - [2026-09-16](dev-meeting-2026-09-16)
 - [2026-09-02](dev-meeting-2026-09-02)
 - [2026-08-19](dev-meeting-2026-08-19)
