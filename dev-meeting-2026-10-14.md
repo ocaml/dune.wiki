@@ -8,7 +8,7 @@
     - discuss new package build pipeline + benefits https://github.com/ocaml/dune/issues/9983
     - eventual goal building dune with dune pkg (prototype works!)
   - Dev tools (@shonfeder)
-- 3.25 release (@Alzter and @shonfeder)
+- 3.25 release (@Alizter and @shonfeder)
  
 
 # Meeting notes
