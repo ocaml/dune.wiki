@@ -10,7 +10,7 @@
 - [Roadmap](#roadmap)
   - [Phase I: Prototyping [**completed**]](#phase-i-prototyping-completed)
   - [Phase II: Stabilisation [**active**]](#phase-ii-stabilisation-active)
-    - [1. Improve Release Process and CI Coverage [**in progress**]](#1-improve-release-process-and-ci-coverage-in-progress)
+    - [1. Improve Release Process and CI Coverage [**completed**]](#1-improve-release-process-and-ci-coverage-in-progress)
     - [2. Relocatable compiler support [**completed**]](#2-relocatable-compiler-support-completed)
     - [3. Support for external packages depending on locally defined packages [**in progress**]](#3-support-for-external-packages-depending-on-locally-defined-packages-in-progress)
     - [4. Mature Support for Development tools [**in progress**]](#4-mature-support-for-development-tools-in-progress)
