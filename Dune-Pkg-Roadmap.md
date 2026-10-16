@@ -24,7 +24,7 @@
 
 <!-- markdown-toc end -->
 
-:world_map: : planned, :construction: : in progress, :white_check_mark: : completed
+**key**: :world_map: : planned, :construction: : in progress, :white_check_mark: : completed
 
 # Target
 
