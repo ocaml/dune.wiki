@@ -6,7 +6,7 @@
 # Notes
 
 - Move meeting time (@Alizter)
-  - We will move it +1 hr going forward
+  - We will move it -1 hr going forward
 - 3.25 checkin (@Alizter)
   - Main regression fixed, will need some backports into the release branch
     - https://github.com/ocaml/dune/issues/15511
