@@ -44,10 +44,15 @@ Each calendar event has a video link associated.
 - [Dev meeting archive](dev-meeting-archive)
 - [Schedule of presentations](schedule-of-presentations)
 
+Active Roadmaps
+---------------
+
+- [Dune Pkg](https://github.com/ocaml/dune/wiki/Dune-Pkg-Roadmap)
+
 Release Planning
 ----------------
 
-- [Release Process](Release-process)
+- [Release Process](https://github.com/ocaml/dune/tree/main/doc/dev/releases#documentation-and-scripts-for-managing-releases)
 
 Sub-projects
 ------------
@@ -58,6 +63,7 @@ Side meetings
 -------------
 
 - [custom build info and relocation PR](Generate_module)
+
 
 Old Roadmaps
 ------------
