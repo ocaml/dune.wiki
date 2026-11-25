@@ -3,10 +3,10 @@
 Wednesday, November 25, 15:00–16:00 CET. Join via the public calendar on [Home](Home).
 
 - odoc3 update
-- Package management changes
-  - Bin layout
-  - Opaque packages
-- Dune 3.25.0 follow-up: regressions and possible backports
-- Any carry-over from November 11 and new topics
+- Package management changes (Ali)
+  - Runtime dependencies of binaries from packages that aren't always packages
+- Dune 3.25.0 follow-up (Ali)
+  - Needs decision on https://github.com/ocaml/dune/issues/17030
+
 
 # Notes
