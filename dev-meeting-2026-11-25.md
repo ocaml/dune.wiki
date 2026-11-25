@@ -13,4 +13,4 @@ Wednesday, November 25, 15:00–16:00 CET. Join via the public calendar on [Home
 
 # Notes
 
-Attendees: Chukwuma Akunyili, @Alizter, @shonfeder, @tim-ats-d, @mefyl, @puneeth, @xvw, @art-w, @Leonidas-from-XIV
+Attendees: Chukwuma Akunyili, @Alizter, @shonfeder, @tim-ats-d, @mefyl, @puneeth, @xvw, @art-w, @Leonidas-from-XIV, @rgrinberg
