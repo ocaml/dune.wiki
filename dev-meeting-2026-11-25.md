@@ -48,3 +48,19 @@ Attendees: Chukwuma Akunyili, @Alizter, @shonfeder, @tim-ats-d, @mefyl, @puneeth
   * There is no point in autolocking for different platforms
   * The failure Thomas is seeing is due to separate lockfiles for separate platforms could fail independently but now it is a single lock file and it can't be created if one of the platforms fails
   * Setting was picked by Steven and might need to be reevaluated, but not in a point release
+
+## Qualified tools (@mefyl)
+
+- Code is fine and the refactoring is fine too
+- Rudi is not convinced that this is a feature that Dune should have
+- Currently the users need to set solver env variables
+  * This is somewhat different from other solver variables
+  * `with-dev-setup` is not transitive, `with-doc` probably is, but its a user preference
+- They need to be special-cased even in the new PR
+- `with-doc` transitivity is a user preference
+- Currently the entire lock dir is a prerequisite for building anything in the project
+- Do people demand a feature like this?
+- A simpler version that just configures local packages could be good enough
+- No need for solver variable configuration (local, transitive etc)
+- We already special-case `with-test` and the semantics are complex
+- We want users to only build what they need and not over-build dependencies
