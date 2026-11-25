@@ -12,3 +12,5 @@ Wednesday, November 25, 15:00–16:00 CET. Join via the public calendar on [Home
   - Design and implementation decision on https://github.com/ocaml/dune/pull/17123
 
 # Notes
+
+Attendees: Chukwuma Akunyili, @Alizter, @shonfeder, @tim-ats-d, @mefyl, @puneeth, @xvw, @art-w, @Leonidas-from-XIV
