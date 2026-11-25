@@ -4,7 +4,7 @@ Wednesday, November 25, 15:00–16:00 CET. Join via the public calendar on [Home
 
 - odoc3 update
 - Package management changes (Ali)
-  - Runtime dependencies of binaries from packages that aren't always packages
+  - Runtime dependencies of binaries from packages that aren't always packages (ocaml and ocamlrun)
 - Dune 3.25.0 follow-up (Ali)
   - Needs decision on https://github.com/ocaml/dune/issues/17030
 - Qualified tools (mefyl)
