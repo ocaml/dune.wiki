@@ -5,7 +5,7 @@ on [Home](Home).
 
 - Removing version numbers from portable lock directory paths
   - https://github.com/ocaml/dune/pull/17529
-- Qualified dependencies change — presentation by @mefyl
+- Qualified dependencies change - presentation by @mefyl
   - https://github.com/ocaml/dune/pull/17352
 
 # Notes
