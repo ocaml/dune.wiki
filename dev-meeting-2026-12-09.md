@@ -5,6 +5,7 @@ on [Home](Home).
 
 - Qualified dependencies change - presentation by @mefyl
   - https://github.com/ocaml/dune/pull/17352
-
+- Avoiding caching non-fatal ocamldep error (@mefyl) 
+  - https://github.com/ocaml/dune/pull/17553
 
 # Notes
