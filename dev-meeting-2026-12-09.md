@@ -7,5 +7,7 @@ on [Home](Home).
   - https://github.com/ocaml/dune/pull/17352
 - Avoiding caching non-fatal ocamldep error (@mefyl) 
   - https://github.com/ocaml/dune/pull/17553
+- Release @shonfeder
+  - https://github.com/ocaml/dune/issues/17033
 
 # Notes
