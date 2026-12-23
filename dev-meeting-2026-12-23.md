@@ -1,0 +1,24 @@
+# Meeting Notes
+
+- Release of 3.26 (@shonfeder)
+  - Skipped the pending 3.25.1, since only minor bugs that we're fixing in trunk
+  - Planning to cut the branch next tuesday
+- Tool redesign (@Sudha247 and @mefyl)
+  - Converging on satisfaction of the spec'ed requirements
+  - Expect this will be shipping in January
+- In&Out work is shaping up to land in early 2027 (@alizter)
+  - No major known defects, and is now starting to land in bigger chunks
+  - Also expecting completion early next year
+- Dune monitor (@rgrinberg)
+  - dune monitor reworked and lives its in own package (mostly vibe coded)
+  - provides a more featurefull monitor
+  - now works entirely over rpc, and can support multiple running dunes
+  - helps gives insights into builds, e.g., to identify bottlenecks
+  - lwt for concurrency
+  - invitation for all to give it a try and report bugs or feature requests
+- Rules plugin (@rgrinberg)
+  - Allows dynamic rules over RPC
+  - being used to remove some boilerplate over dune's own files
+  - Allows abstracting over rule patterns
+  - API still bare bones
+  - Doesn't yet work from packages, but it will come to do so soon
